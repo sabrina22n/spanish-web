@@ -294,16 +294,21 @@
           <div class="ex-tabs">
             <button class="ex-tab active" data-group="ar">🟢 Regulares -AR</button>
             <button class="ex-tab" data-group="er-ir">🔵 Regulares -ER / -IR</button>
+            <button class="ex-tab" data-group="regulares-mix">🟣 Regulares -AR / -ER / -IR</button>
             <button class="ex-tab" data-group="irregulares">⭐ Irregulares</button>
             <button class="ex-tab" data-group="mezcla">🎲 Mezcla</button>
-            <button class="ex-tab" data-group="historia">📖 Historia</button>
+            <button class="ex-tab" data-group="historia">📖 Historia 1</button>
+            <button class="ex-tab" data-group="historia-2">🧳 Historia 2</button>
+            <button class="ex-tab" data-group="historia-3">📦 Historia 3</button>
+            <button class="ex-tab" data-group="colon">🧭 Colón</button>
+            <button class="ex-tab" data-group="personaje">✍️ Ahora tú</button>
           </div>
 
           <!-- ═════ REGULARES -AR ═════ -->
           <div id="ex-ar" class="ex-panel active">
             <div class="tip blue" style="margin-bottom:16px">
               <span class="ti">💡</span>
-              <span>Terminaciones -AR en indefinido: <strong>-é, -aste, -ó, -amos, -aron</strong>. ¡Ojo con la tilde en <em>yo</em> y <em>él</em>: habl<strong>é</strong>, habl<strong>ó</strong>! Y en <em>yo</em>, los verbos en -car, -gar, -zar cambian: bus<strong>qu</strong>é, lle<strong>gu</strong>é, empe<strong>c</strong>é.</span>
+              <span>Terminaciones -AR en indefinido: <strong>-é, -aste, -ó, -amos, -aron</strong>. ¡Ojo con la tilde en <em>yo</em> y <em>él</em>: habl<strong>é</strong>, habl<strong>ó</strong>! Aquí solo practicas verbos totalmente regulares.</span>
             </div>
             <div class="fill-group">
               <div class="fill-list">
@@ -311,8 +316,8 @@
                   <div class="fi-sentence"><span class="fi-num">1.</span> Ayer yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> con mi madre por teléfono. <span class="fi-options">(hablar)</span></div>
                   <span class="fill-hint"></span>
                 </div>
-                <div class="fill-item" data-answer="organizaron">
-                  <div class="fi-sentence"><span class="fi-num">2.</span> El sábado pasado mis amigos <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> una fiesta sorpresa. <span class="fi-options">(organizar)</span></div>
+                <div class="fill-item" data-answer="prepararon">
+                  <div class="fi-sentence"><span class="fi-num">2.</span> El sábado pasado mis amigos <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> una fiesta sorpresa. <span class="fi-options">(preparar)</span></div>
                   <span class="fill-hint"></span>
                 </div>
                 <div class="fill-item" data-answer="terminaste">
@@ -323,20 +328,20 @@
                   <div class="fi-sentence"><span class="fi-num">4.</span> Nosotros <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> a Madrid en 2019. <span class="fi-options">(viajar)</span></div>
                   <span class="fill-hint"></span>
                 </div>
-                <div class="fill-item" data-answer="empezó">
-                  <div class="fi-sentence"><span class="fi-num">5.</span> La película <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> a las nueve en punto. <span class="fi-options">(empezar)</span></div>
+                <div class="fill-item" data-answer="duró">
+                  <div class="fi-sentence"><span class="fi-num">5.</span> La película <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> casi tres horas. <span class="fi-options">(durar)</span></div>
                   <span class="fill-hint"></span>
                 </div>
-                <div class="fill-item" data-answer="llegué">
-                  <div class="fi-sentence"><span class="fi-num">6.</span> Yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> al aeropuerto con dos horas de retraso. <span class="fi-options">(llegar)</span></div>
+                <div class="fill-item" data-answer="trabajé">
+                  <div class="fi-sentence"><span class="fi-num">6.</span> Yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> en la oficina hasta las diez de la noche. <span class="fi-options">(trabajar)</span></div>
                   <span class="fill-hint"></span>
                 </div>
                 <div class="fill-item" data-answer="cenaron">
                   <div class="fi-sentence"><span class="fi-num">7.</span> El viernes ustedes <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> en un restaurante italiano. <span class="fi-options">(cenar)</span></div>
                   <span class="fill-hint"></span>
                 </div>
-                <div class="fill-item" data-answer="busqué">
-                  <div class="fi-sentence"><span class="fi-num">8.</span> Anoche yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> las llaves por toda la casa. <span class="fi-options">(buscar)</span></div>
+                <div class="fill-item" data-answer="limpié">
+                  <div class="fi-sentence"><span class="fi-num">8.</span> Anoche yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> toda la casa. <span class="fi-options">(limpiar)</span></div>
                   <span class="fill-hint"></span>
                 </div>
                 <div class="fill-item" data-answer="aprobó">
@@ -360,7 +365,7 @@
           <div id="ex-er-ir" class="ex-panel">
             <div class="tip blue" style="margin-bottom:16px">
               <span class="ti">💡</span>
-              <span>Terminaciones -ER / -IR en indefinido: <strong>-í, -iste, -ió, -imos, -ieron</strong>. Son iguales para los dos grupos. Cuidado con <em>leer</em> y <em>oír</em>: le<strong>y</strong>ó, o<strong>y</strong>eron.</span>
+              <span>Terminaciones -ER / -IR en indefinido: <strong>-í, -iste, -ió, -imos, -ieron</strong>. Son iguales para los dos grupos.</span>
             </div>
             <div class="fill-group">
               <div class="fill-list">
@@ -380,16 +385,16 @@
                   <div class="fi-sentence"><span class="fi-num">4.</span> El mes pasado nosotros <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> una carta al alcalde. <span class="fi-options">(escribir)</span></div>
                   <span class="fill-hint"></span>
                 </div>
-                <div class="fill-item" data-answer="leyó">
-                  <div class="fi-sentence"><span class="fi-num">5.</span> Ella <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> la novela en un solo fin de semana. <span class="fi-options">(leer)</span></div>
+                <div class="fill-item" data-answer="aprendió">
+                  <div class="fi-sentence"><span class="fi-num">5.</span> Ella <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> a nadar en un solo verano. <span class="fi-options">(aprender)</span></div>
                   <span class="fill-hint"></span>
                 </div>
                 <div class="fill-item" data-answer="salió">
                   <div class="fi-sentence"><span class="fi-num">6.</span> El tren <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> de la estación a las ocho. <span class="fi-options">(salir)</span></div>
                   <span class="fill-hint"></span>
                 </div>
-                <div class="fill-item" data-answer="oí">
-                  <div class="fi-sentence"><span class="fi-num">7.</span> De repente yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> un ruido extraño en la cocina. <span class="fi-options">(oír)</span></div>
+                <div class="fill-item" data-answer="entendí">
+                  <div class="fi-sentence"><span class="fi-num">7.</span> De repente yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> la explicación del profesor. <span class="fi-options">(entender)</span></div>
                   <span class="fill-hint"></span>
                 </div>
                 <div class="fill-item" data-answer="perdieron">
@@ -412,6 +417,79 @@
               </div>
             </div>
           </div><!-- /ex-er-ir -->
+
+          <!-- ═════ REGULARES MEZCLADOS -AR / -ER / -IR ═════ -->
+          <div id="ex-regulares-mix" class="ex-panel">
+            <div class="tip blue" style="margin-bottom:16px">
+              <span class="ti">💡</span>
+              <span>Solo verbos regulares, mezclados. <strong>-AR:</strong> -é, -aste, -ó, -amos, -aron. <strong>-ER / -IR:</strong> -í, -iste, -ió, -imos, -ieron. ¡No olvides la tilde en <em>yo</em> y <em>él</em>!</span>
+            </div>
+            <div class="fill-group">
+              <div class="fill-list">
+                <div class="fill-item" data-answer="bailamos">
+                  <div class="fi-sentence"><span class="fi-num">1.</span> Nosotros <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> toda la noche en la boda de Lucía. <span class="fi-options">(bailar)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="bebió">
+                  <div class="fi-sentence"><span class="fi-num">2.</span> Mi padre <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> un café antes de salir de casa. <span class="fi-options">(beber)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="subiste">
+                  <div class="fi-sentence"><span class="fi-num">3.</span> ¿Tú <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> a la montaña el sábado? <span class="fi-options">(subir)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="visité">
+                  <div class="fi-sentence"><span class="fi-num">4.</span> El verano pasado yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> a mis abuelos en el pueblo. <span class="fi-options">(visitar)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="corrieron">
+                  <div class="fi-sentence"><span class="fi-num">5.</span> Ellos <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> diez kilómetros el domingo por la mañana. <span class="fi-options">(correr)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="compartimos">
+                  <div class="fi-sentence"><span class="fi-num">6.</span> Nosotros <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> un taxi hasta el centro. <span class="fi-options">(compartir)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="estudió">
+                  <div class="fi-sentence"><span class="fi-num">7.</span> ¿Usted <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> Medicina en Salamanca? <span class="fi-options">(estudiar)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="vendí">
+                  <div class="fi-sentence"><span class="fi-num">8.</span> Yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> mi coche viejo el mes pasado. <span class="fi-options">(vender)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="llamaron">
+                  <div class="fi-sentence"><span class="fi-num">9.</span> Ustedes me <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> tres veces anoche. <span class="fi-options">(llamar)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="asististe">
+                  <div class="fi-sentence"><span class="fi-num">10.</span> ¿Tú <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> a la reunión del lunes? <span class="fi-options">(asistir)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="cocinó">
+                  <div class="fi-sentence"><span class="fi-num">11.</span> Mi hermana <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> una tarta de chocolate para mi cumpleaños. <span class="fi-options">(cocinar)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="comprendí">
+                  <div class="fi-sentence"><span class="fi-num">12.</span> Al final yo <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> el problema de matemáticas. <span class="fi-options">(comprender)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="nadaron">
+                  <div class="fi-sentence"><span class="fi-num">13.</span> Los niños <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> en el lago toda la tarde. <span class="fi-options">(nadar)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+                <div class="fill-item" data-answer="metimos">
+                  <div class="fi-sentence"><span class="fi-num">14.</span> Nosotros <span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span> toda la ropa en una sola maleta. <span class="fi-options">(meter)</span></div>
+                  <span class="fill-hint"></span>
+                </div>
+              </div>
+              <div class="ex-actions">
+                <button class="fill-check ex-btn ex-btn--primary">Verificar</button>
+                <button class="fill-reset ex-btn ex-btn--ghost">Reiniciar</button>
+                <span class="fill-score"></span>
+              </div>
+            </div>
+          </div><!-- /ex-regulares-mix -->
 
           <!-- ═════ IRREGULARES ═════ -->
           <div id="ex-irregulares" class="ex-panel">
@@ -477,6 +555,7 @@
               </div>
             </div>
           </div><!-- /ex-irregulares -->
+
 
           <!-- ═════ MEZCLA ═════ -->
           <div id="ex-mezcla" class="ex-panel">
@@ -607,6 +686,224 @@
             </div>
           </div><!-- /ex-historia -->
 
+          <!-- ═════ HISTORIA-2 ═════ -->
+          <div id="ex-historia-2" class="ex-panel">
+            <div class="tip blue" style="margin-bottom:16px">
+              <span class="ti">🧳</span>
+              <span>Lucía cuenta su viaje a México. Completa con el verbo en <strong>pretérito indefinido</strong>.</span>
+            </div>
+            <div class="fill-group">
+              <div class="story-text" style="margin-bottom:16px">
+                El verano pasado mi hermana y yo <span class="fill-item" data-answer="viajamos"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(viajar)</span> a México. El avión <span class="fill-item" data-answer="aterrizó"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(aterrizar)</span> en la capital a medianoche y nosotras <span class="fill-item" data-answer="tomamos"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(tomar)</span> un taxi al hotel. Al día siguiente <span class="fill-item" data-answer="visitamos"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(visitar)</span> el Museo de Antropología y <span class="fill-item" data-answer="comimos"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(comer)</span> tacos en un mercado.
+              </div>
+              <div class="story-text" style="margin-bottom:16px">
+                El tercer día <span class="fill-item" data-answer="fuimos"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(ir)</span> a Teotihuacán. Mi hermana <span class="fill-item" data-answer="subió"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(subir)</span> a la Pirámide del Sol, pero yo no <span class="fill-item" data-answer="pude"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(poder)</span> porque me dolía la rodilla. Allí <span class="fill-item" data-answer="conocimos"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(conocer)</span> a una pareja de Argentina que nos <span class="fill-item" data-answer="dio"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(dar)</span> muchos consejos para el resto del viaje.
+              </div>
+              <div class="story-text" style="margin-bottom:16px">
+                La última noche <span class="fill-item" data-answer="hubo"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(haber)</span> una fiesta en la plaza. La gente <span class="fill-item" data-answer="bailó"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(bailar)</span> hasta las tres y yo <span class="fill-item" data-answer="probé"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(probar)</span> mi primer mezcal. ¡Nunca me <span class="fill-item" data-answer="divertí"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(divertir)</span> tanto! Cuando <span class="fill-item" data-answer="regresé"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(regresar)</span> a casa, le <span class="fill-item" data-answer="dije"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(decir)</span> a mi madre: «¡Quiero volver el año que viene!».
+              </div>
+              <details class="story-translation">
+                <summary>🇬🇧 Ver traducción <span class="en-inline">(show translation)</span></summary>
+                <p>
+                  Last summer my sister and I travelled to Mexico. The plane landed in the capital at midnight and we took a taxi to the hotel. The next day we visited the Museum of Anthropology and ate tacos at a market.<br><br>
+                  On the third day we went to Teotihuacán. My sister climbed the Pyramid of the Sun, but I couldn't because my knee hurt. There we met a couple from Argentina who gave us lots of advice for the rest of the trip.<br><br>
+                  On the last night there was a party in the square. People danced until three and I tried my first mezcal. I never had so much fun! When I got back home, I told my mother: "I want to go back next year!"
+                </p>
+              </details>
+              <div class="ex-actions">
+                <button class="fill-check ex-btn ex-btn--primary">Verificar</button>
+                <button class="fill-reset ex-btn ex-btn--ghost">Reiniciar</button>
+                <span class="fill-score"></span>
+              </div>
+            </div>
+          </div><!-- /ex-historia-2 -->
+
+          <!-- ═════ HISTORIA-3 ═════ -->
+          <div id="ex-historia-3" class="ex-panel">
+            <div class="tip blue" style="margin-bottom:16px">
+              <span class="ti">📦</span>
+              <span>El sábado de la mudanza de Andrés. Completa con el verbo en <strong>pretérito indefinido</strong>.</span>
+            </div>
+            <div class="fill-group">
+              <div class="story-text" style="margin-bottom:16px">
+                El mes pasado Andrés y su novia se <span class="fill-item" data-answer="mudaron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(mudarse)</span> a un piso nuevo. El sábado por la mañana sus amigos <span class="fill-item" data-answer="vinieron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(venir)</span> a ayudar. Andrés <span class="fill-item" data-answer="puso"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(poner)</span> música y todos <span class="fill-item" data-answer="empezaron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(empezar)</span> a trabajar.
+              </div>
+              <div class="story-text" style="margin-bottom:16px">
+                Primero <span class="fill-item" data-answer="metieron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(meter)</span> los libros en cajas. Después, Carlos <span class="fill-item" data-answer="condujo"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(conducir)</span> la furgoneta hasta el nuevo barrio. —¿Y tú qué <span class="fill-item" data-answer="hiciste"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(hacer)</span>? —le <span class="fill-item" data-answer="preguntó"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(preguntar)</span> Andrés a su hermana. —Yo <span class="fill-item" data-answer="limpié"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(limpiar)</span> la cocina y <span class="fill-item" data-answer="saqué"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(sacar)</span> la basura —<span class="fill-item" data-answer="respondió"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(responder)</span> ella.
+              </div>
+              <div class="story-text" style="margin-bottom:16px">
+                Por la tarde, el sofá no <span class="fill-item" data-answer="cupo"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(caber)</span> por la puerta y <span class="fill-item" data-answer="tuvieron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(tener)</span> que subirlo por el balcón. ¡Qué miedo! Pero al final todo <span class="fill-item" data-answer="salió"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(salir)</span> bien. Por la noche <span class="fill-item" data-answer="pidieron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(pedir)</span> pizza y <span class="fill-item" data-answer="durmieron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(dormir)</span> en el suelo, entre cajas, pero muy felices.
+              </div>
+              <details class="story-translation">
+                <summary>🇬🇧 Ver traducción <span class="en-inline">(show translation)</span></summary>
+                <p>
+                  Last month Andrés and his girlfriend moved to a new flat. On Saturday morning their friends came to help. Andrés put on some music and everyone started working.<br><br>
+                  First they put the books in boxes. Then Carlos drove the van to the new neighbourhood. "And what did you do?" Andrés asked his sister. "I cleaned the kitchen and took out the rubbish," she answered.<br><br>
+                  In the afternoon, the sofa didn't fit through the door and they had to lift it up through the balcony. How scary! But in the end everything went well. In the evening they ordered pizza and slept on the floor, among the boxes, but very happy.
+                </p>
+              </details>
+              <div class="ex-actions">
+                <button class="fill-check ex-btn ex-btn--primary">Verificar</button>
+                <button class="fill-reset ex-btn ex-btn--ghost">Reiniciar</button>
+                <span class="fill-score"></span>
+              </div>
+            </div>
+          </div><!-- /ex-historia-3 -->
+
+          <!-- ═════ PERSONAJE HISTÓRICO: COLÓN ═════ -->
+          <div id="ex-colon" class="ex-panel">
+            <div class="tip blue" style="margin-bottom:16px">
+              <span class="ti">🧭</span>
+              <span>Lee la historia de <strong>Cristóbal Colón</strong> y cambia los verbos entre paréntesis al <strong>pretérito indefinido</strong>.</span>
+            </div>
+            <div class="fill-group">
+              <div class="story-text" style="margin-bottom:16px">
+                Cristóbal Colón, el famoso navegante, <span class="fill-item" data-answer="nació"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(nacer)</span> en Génova (Italia), probablemente en 1451. <span class="fill-item" data-answer="Aprendió"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(aprender)</span> el arte de la navegación desde muy joven y <span class="fill-item" data-answer="viajó"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(viajar)</span> mucho por las costas de África. En 1484 <span class="fill-item" data-answer="fue"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(ir)</span> a Portugal a visitar al rey y le <span class="fill-item" data-answer="pidió"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(pedir)</span> dinero para hacer una expedición a la India por una ruta nueva: hacia el oeste. Pero el rey de Portugal no le <span class="fill-item" data-answer="dio"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(dar)</span> el dinero. Entonces Colón se <span class="fill-item" data-answer="fue"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(ir)</span> a España para pedir ayuda a los Reyes Católicos, Isabel y Fernando. <span class="fill-item" data-answer="Tuvo"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(tener)</span> que esperar unos años, pero al final los reyes le <span class="fill-item" data-answer="dieron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(dar)</span> tres barcos y dinero para la expedición.
+              </div>
+              <div class="story-text" style="margin-bottom:16px">
+                Colón <span class="fill-item" data-answer="salió"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(salir)</span> del puerto de Palos el 3 de agosto de 1492. El viaje <span class="fill-item" data-answer="fue"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(ser)</span> largo y difícil, pero el 12 de octubre el marinero Rodrigo de Triana <span class="fill-item" data-answer="vio"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(ver)</span> tierra. Colón <span class="fill-item" data-answer="exploró"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(explorar)</span> las islas del Caribe durante unos meses y después <span class="fill-item" data-answer="volvió"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(volver)</span> a España. Las noticias del Nuevo Mundo <span class="fill-item" data-answer="crearon"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(crear)</span> mucha expectación en toda Europa.
+              </div>
+              <div class="story-text" style="margin-bottom:16px">
+                Colón <span class="fill-item" data-answer="hizo"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(hacer)</span> tres viajes más a América y <span class="fill-item" data-answer="llegó"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(llegar)</span> a ser un hombre muy famoso. Sin embargo, en 1500 los reyes le <span class="fill-item" data-answer="quitaron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(quitar)</span> el cargo de gobernador por los problemas en las colonias. <span class="fill-item" data-answer="Murió"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(morir)</span> en Valladolid en 1506. Curiosamente, Colón nunca <span class="fill-item" data-answer="supo"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(saber)</span> la verdad sobre su descubrimiento: siempre <span class="fill-item" data-answer="pensó"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(pensar)</span> que sus barcos <span class="fill-item" data-answer="llegaron"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span><span class="fill-hint"></span></span> <span class="fi-options">(llegar)</span> a Asia y no a un continente nuevo.
+              </div>
+              <details class="story-translation">
+                <summary>🇬🇧 Ver traducción <span class="en-inline">(show translation)</span></summary>
+                <p>
+                  Christopher Columbus, the famous navigator, was born in Genoa (Italy), probably in 1451. He learned the art of navigation from a very young age and travelled a lot along the coasts of Africa. In 1484 he went to Portugal to visit the king and asked him for money to make an expedition to India by a new route: westwards. But the king of Portugal didn't give him the money. So Columbus went to Spain to ask the Catholic Monarchs, Isabella and Ferdinand, for help. He had to wait a few years, but in the end the monarchs gave him three ships and money for the expedition.<br><br>
+                  Columbus left the port of Palos on 3 August 1492. The voyage was long and difficult, but on 12 October the sailor Rodrigo de Triana saw land. Columbus explored the Caribbean islands for a few months and then returned to Spain. The news of the New World created great excitement all over Europe.<br><br>
+                  Columbus made three more voyages to America and became a very famous man. However, in 1500 the monarchs removed him from his post as governor because of the problems in the colonies. He died in Valladolid in 1506. Curiously, Columbus never knew the truth about his discovery: he always thought that his ships had reached Asia and not a new continent.
+                </p>
+              </details>
+              <div class="ex-actions">
+                <button class="fill-check ex-btn ex-btn--primary">Verificar</button>
+                <button class="fill-reset ex-btn ex-btn--ghost">Reiniciar</button>
+                <span class="fill-score"></span>
+              </div>
+            </div>
+          </div><!-- /ex-colon -->
+
+          <!-- ═════ AHORA TÚ: PERSONAJE HISTÓRICO (expresión escrita) ═════ -->
+          <div id="ex-personaje" class="ex-panel">
+            <div class="tip blue" style="margin-bottom:16px">
+              <span class="ti">✍️</span>
+              <span><strong>¡Ahora tú!</strong> Elige a una persona importante de la historia (un científico, una artista, un deportista, un político…). Busca información sobre su vida en internet y responde a las preguntas con frases completas en <strong>pretérito indefinido</strong>. Al final, pulsa el botón para ver tu biografía completa, como la de Colón.</span>
+            </div>
+            <div class="tip yellow" style="margin-bottom:16px">
+              <span class="ti">💡</span>
+              <span>Ideas: Frida Kahlo, Marie Curie, Pablo Picasso, Gabriel García Márquez, Nelson Mandela, Simón Bolívar, Rosalía de Castro, Albert Einstein… Los ejemplos de cada pregunta cuentan la vida de <strong>Frida Kahlo</strong>.</span>
+            </div>
+            <div class="wp-group" data-storage="personaje-indefinido">
+              <div class="wp-item">
+                <div class="wp-head">
+                  <span class="wp-q"><span class="fi-num">1.</span> 🙋 ¿Quién fue tu personaje? ¿Dónde y cuándo nació?</span>
+                  <span class="wp-tag ind">🔴 Indefinido</span>
+                </div>
+                <div class="wp-starter">💬 Fue un/una… / Nació en… en…</div>
+                <textarea class="wp-answer" rows="3" placeholder="Escribe tu respuesta aquí…"></textarea>
+                <details class="wp-example">
+                  <summary>👀 Ver ejemplo</summary>
+                  <p>Frida Kahlo <span class="conj-end">fue</span> una pintora mexicana. <span class="conj-end">Nació</span> en Coyoacán, en la Ciudad de México, en 1907.</p>
+                </details>
+              </div>
+              <div class="wp-item">
+                <div class="wp-head">
+                  <span class="wp-q"><span class="fi-num">2.</span> 📚 ¿Qué estudió o aprendió de joven?</span>
+                  <span class="wp-tag ind">🔴 Indefinido</span>
+                </div>
+                <div class="wp-starter">💬 Estudió… / Aprendió a… / Empezó a…</div>
+                <textarea class="wp-answer" rows="3" placeholder="Escribe tu respuesta aquí…"></textarea>
+                <details class="wp-example">
+                  <summary>👀 Ver ejemplo</summary>
+                  <p>De joven <span class="conj-end">estudió</span> en la Escuela Nacional Preparatoria, una de las mejores escuelas de México.</p>
+                </details>
+              </div>
+              <div class="wp-item">
+                <div class="wp-head">
+                  <span class="wp-q"><span class="fi-num">3.</span> ⚡ ¿Pasó algo importante en su vida que lo cambió todo?</span>
+                  <span class="wp-tag ind">🔴 Indefinido</span>
+                </div>
+                <div class="wp-starter">💬 En… / Un día… / De repente…</div>
+                <textarea class="wp-answer" rows="3" placeholder="Escribe tu respuesta aquí…"></textarea>
+                <details class="wp-example">
+                  <summary>👀 Ver ejemplo</summary>
+                  <p>En 1925 <span class="conj-end">tuvo</span> un accidente de autobús muy grave y <span class="conj-end">pasó</span> muchos meses en la cama.</p>
+                </details>
+              </div>
+              <div class="wp-item">
+                <div class="wp-head">
+                  <span class="wp-q"><span class="fi-num">4.</span> ⭐ ¿Qué hizo de importante? ¿Por qué es famoso o famosa?</span>
+                  <span class="wp-tag ind">🔴 Indefinido</span>
+                </div>
+                <div class="wp-starter">💬 Hizo… / Creó… / Descubrió… / Escribió…</div>
+                <textarea class="wp-answer" rows="3" placeholder="Escribe tu respuesta aquí…"></textarea>
+                <details class="wp-example">
+                  <summary>👀 Ver ejemplo</summary>
+                  <p>En la cama <span class="conj-end">empezó</span> a pintar. <span class="conj-end">Pintó</span> muchos autorretratos y <span class="conj-end">creó</span> un estilo muy personal.</p>
+                </details>
+              </div>
+              <div class="wp-item">
+                <div class="wp-head">
+                  <span class="wp-q"><span class="fi-num">5.</span> 👥 ¿Conoció a alguien importante? ¿Se casó, tuvo hijos?</span>
+                  <span class="wp-tag ind">🔴 Indefinido</span>
+                </div>
+                <div class="wp-starter">💬 Conoció a… / Se casó con… / Trabajó con…</div>
+                <textarea class="wp-answer" rows="3" placeholder="Escribe tu respuesta aquí…"></textarea>
+                <details class="wp-example">
+                  <summary>👀 Ver ejemplo</summary>
+                  <p>En 1929 se <span class="conj-end">casó</span> con el pintor Diego Rivera. <span class="conj-end">Viajaron</span> juntos a Estados Unidos.</p>
+                </details>
+              </div>
+              <div class="wp-item">
+                <div class="wp-head">
+                  <span class="wp-q"><span class="fi-num">6.</span> 🌍 ¿Viajó? ¿Adónde fue y qué hizo allí?</span>
+                  <span class="wp-tag ind">🔴 Indefinido</span>
+                </div>
+                <div class="wp-starter">💬 Viajó a… / Vivió en… / Fue a…</div>
+                <textarea class="wp-answer" rows="3" placeholder="Escribe tu respuesta aquí…"></textarea>
+                <details class="wp-example">
+                  <summary>👀 Ver ejemplo</summary>
+                  <p>En 1939 <span class="conj-end">fue</span> a París y <span class="conj-end">expuso</span> sus cuadros. El Museo del Louvre <span class="conj-end">compró</span> una de sus obras.</p>
+                </details>
+              </div>
+              <div class="wp-item">
+                <div class="wp-head">
+                  <span class="wp-q"><span class="fi-num">7.</span> 😣 ¿Tuvo problemas o dificultades?</span>
+                  <span class="wp-tag ind">🔴 Indefinido</span>
+                </div>
+                <div class="wp-starter">💬 Tuvo que… / Sufrió… / No pudo…</div>
+                <textarea class="wp-answer" rows="3" placeholder="Escribe tu respuesta aquí…"></textarea>
+                <details class="wp-example">
+                  <summary>👀 Ver ejemplo</summary>
+                  <p><span class="conj-end">Sufrió</span> mucho dolor toda su vida y <span class="conj-end">tuvo</span> más de treinta operaciones.</p>
+                </details>
+              </div>
+              <div class="wp-item">
+                <div class="wp-head">
+                  <span class="wp-q"><span class="fi-num">8.</span> 🕊️ ¿Cuándo y dónde murió? ¿Qué dejó al mundo?</span>
+                  <span class="wp-tag ind">🔴 Indefinido</span>
+                </div>
+                <div class="wp-starter">💬 Murió en… / Dejó…</div>
+                <textarea class="wp-answer" rows="3" placeholder="Escribe tu respuesta aquí…"></textarea>
+                <details class="wp-example">
+                  <summary>👀 Ver ejemplo</summary>
+                  <p><span class="conj-end">Murió</span> en 1954 en su casa de Coyoacán, la Casa Azul, que hoy es un museo muy visitado.</p>
+                </details>
+              </div>
+              <div class="ex-actions" style="margin-top:8px">
+                <button class="wp-compile ex-btn ex-btn--primary">📝 Ver mi biografía completa</button>
+                <button class="wp-reset ex-btn ex-btn--ghost">Borrar todo</button>
+              </div>
+              <div class="wp-result" hidden>
+                <h3 class="section-label">Mi personaje histórico</h3>
+                <div class="wp-story"></div>
+                <div class="tip yellow" style="margin-top:14px">
+                  <span class="ti">✅</span>
+                  <span><strong>Revisa tu texto:</strong> ¿usaste el <strong>indefinido</strong> para todas las acciones (<em>nació, estudió, viajó, murió</em>)? ¿Escribiste bien los irregulares (<em>fue, tuvo, hizo, pudo</em>)? ¿Y los cambios en <em>él</em>: <em>murió, pidió, leyó</em>?</span>
+                </div>
+              </div>
+            </div>
+          </div><!-- /ex-personaje -->
+
         </section>
 <div class="tense-nav"><a href="verbos-indicativo-imperfecto.html"><span class="tn-label">← Anterior</span>Pretérito Imperfecto</a><a href="verbos-indicativo-pluscuamperfecto.html" class="tn-next"><span class="tn-label">Siguiente →</span>Pretérito Pluscuamperfecto</a></div>
 
@@ -621,5 +918,33 @@
 <script src="../js/nav.js"></script>
 <script src="../js/main.js"></script>
 <script>buildSidebar('verbos');</script>
+<script>
+document.querySelectorAll('.wp-group').forEach(group => {
+  const key = 'wp-' + group.dataset.storage;
+  const areas = [...group.querySelectorAll('.wp-answer')];
+  const result = group.querySelector('.wp-result');
+  const story = group.querySelector('.wp-story');
+  try {
+    const saved = JSON.parse(localStorage.getItem(key) || '[]');
+    areas.forEach((a, i) => { if (saved[i]) a.value = saved[i]; });
+  } catch (e) {}
+  const save = () => {
+    try { localStorage.setItem(key, JSON.stringify(areas.map(a => a.value))); } catch (e) {}
+  };
+  areas.forEach(a => a.addEventListener('input', save));
+  group.querySelector('.wp-compile').addEventListener('click', () => {
+    const parts = areas.map(a => a.value.trim()).filter(Boolean);
+    story.textContent = parts.length ? parts.join(' ') : 'Todavía no has escrito nada. ¡Responde a las preguntas!';
+    result.hidden = false;
+    result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+  group.querySelector('.wp-reset').addEventListener('click', () => {
+    if (!confirm('¿Seguro que quieres borrar todas tus respuestas?')) return;
+    areas.forEach(a => { a.value = ''; });
+    save();
+    result.hidden = true;
+  });
+});
+</script>
 </body>
 </html>
