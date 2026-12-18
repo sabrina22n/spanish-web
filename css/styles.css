@@ -1317,6 +1317,8 @@ section[id] { scroll-margin-top: 120px; }
 .wp-tag.ind   { background: #fff1f2; color: #9f1239; }
 .wp-tag.imp   { background: #fff7ed; color: #c2410c; }
 .wp-tag.ambos { background: #f5f3ff; color: #6d28d9; }
+.wp-tag.ser   { background: #fef2f2; color: #b91c1c; }
+.wp-tag.estar { background: #eff6ff; color: #1d4ed8; }
 .wp-starter { font-size: 0.82rem; color: #6b7280; font-weight: 600; margin: 6px 0 8px; }
 .wp-answer {
   width: 100%;
