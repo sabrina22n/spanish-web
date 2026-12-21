@@ -1529,3 +1529,12 @@ section[id] { scroll-margin-top: 120px; }
 .v100 .topic-card:hover { border-color: var(--grp); }
 .tc-emos { font-size: 1.2rem; letter-spacing: 2px; }
 .tc-level--grp { background: var(--grp); }
+
+/* Historias (100 verbos) */
+.story-head-v100 {
+  font-size: 1.1rem; font-weight: 900; color: var(--dark);
+  margin-bottom: 16px; display: flex; align-items: center; gap: 8px;
+}
+.story-head-v100 .story-ico { font-size: 1.5rem; }
+.v100 .dnd-group .story-text { line-height: 2.8; }
+.v100 .dnd-group .story-text .drop-zone { min-width: 96px; }

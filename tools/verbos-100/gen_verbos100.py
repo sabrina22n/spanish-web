@@ -3,14 +3,16 @@
 Uso (desde la raíz del repo):
     python3 tools/verbos-100/gen_verbos100.py
 
-Los verbos, ejemplos y frases de los ejercicios están en verbs_data.py.
-Edita ese archivo y vuelve a ejecutar el script.
+Los verbos, ejemplos y frases de los ejercicios están en verbs_data.py;
+las tres historias de cada grupo están en stories_data.py.
+Edita esos archivos y vuelve a ejecutar el script.
 ¡Ojo! El script SOBRESCRIBE esas 6 páginas: los cambios hechos a mano en ellas se pierden.
 """
-import os, sys, random, html
+import os, re, sys, random, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from verbs_data import V
+from stories_data import S
 
 OUT = os.path.join(HERE, '..', '..', 'paginas') + os.sep
 E = lambda s: html.escape(s, quote=False)
@@ -102,6 +104,111 @@ def irregular_order(items, seed):
         if all(i != p for p, i in enumerate(idx)):
             return [items[i] for i in idx]
 
+TENSE_LABEL = {'indef': 'indef.', 'imperf': 'imperf.'}
+FILL_RE = re.compile(r'\{([^{}]+)\}')
+DND_RE  = re.compile(r'\[([^\[\]]+)\]')
+
+def paragraphs(text):
+    return [p.strip() for p in text.strip().split('\n\n') if p.strip()]
+
+def check_coverage(used, verbs, where):
+    want = {x['inf'] for x in verbs}
+    missing, extra = want - set(used), set(used) - want
+    assert not missing and not extra, f'{where}: faltan {sorted(missing)} / sobran {sorted(extra)}'
+
+def story_header(st):
+    return f'''          <div class="story-head-v100"><span class="story-ico">{st["icon"]}</span> {E(st["title"])}</div>'''
+
+def translation(en):
+    body = '<br><br>\n                '.join(E(p) for p in paragraphs(en))
+    return f'''            <details class="story-translation">
+              <summary>🇬🇧 Ver traducción <span class="en-inline">(show translation)</span></summary>
+              <p>
+                {body}
+              </p>
+            </details>'''
+
+def fill_story(n, key, verbs):
+    st = S[n][key]
+    used = []
+    def sub(c):
+        parts = c.split('|')
+        if len(parts) == 2:
+            inf, ans = parts; hint = inf
+        else:
+            inf, tense, ans = parts; hint = f'{inf} · {TENSE_LABEL[tense]}'
+        used.append(inf.lower())
+        ans = ans.replace('/', '|')
+        return (f'<span class="fill-item" data-answer="{A(ans)}"><span class="fi-blank"><input type="text" class="fill-input" placeholder="?"></span>'
+                f'<span class="fill-hint"></span></span> <span class="fi-options">({E(hint)})</span>')
+    paras = []
+    for p in paragraphs(st['text']):
+        chunks = FILL_RE.split(p)
+        # even = text, odd = blank
+        html_p = ''.join(E(c) if i % 2 == 0 else sub(c) for i, c in enumerate(chunks))
+        paras.append(f'            <div class="story-text" style="margin-bottom:16px">\n              {html_p}\n            </div>')
+    check_coverage(used, verbs, f'grupo {n} {key}')
+    if st['tense'] == 'presente':
+        tip = ('Lee la historia y conjuga el verbo entre paréntesis en <strong>presente</strong>.',
+               'Read the story and conjugate the verb in brackets in the present tense.')
+    else:
+        tip = ('Lee la historia y conjuga el verbo entre paréntesis en el tiempo indicado: <strong>indef.</strong> = pretérito indefinido, <strong>imperf.</strong> = pretérito imperfecto.',
+               'Read the story and conjugate the verb in the tense shown: indef. = preterite, imperf. = imperfect.')
+    nl = '\n'
+    return f'''
+        <!-- ═════ HISTORIA {key[1]} ═════ -->
+        <div id="ex-{key}" class="ex-panel">
+          <div class="tip blue" style="margin-bottom:16px">
+            <span class="ti">💡</span>
+            <span>{tip[0]}
+              <span class="en">{tip[1]}</span></span>
+          </div>
+          <div class="fill-group">
+{story_header(st)}
+{nl.join(paras)}
+{translation(st["en"])}
+{actions("fill")}
+          </div>
+        </div><!-- /ex-{key} -->
+'''
+
+def dnd_story(n, verbs):
+    st = S[n]['h3']
+    used, words = [], []
+    def zone(c):
+        inf, ans = c.split('|')
+        used.append(inf.lower()); words.append(ans.lower())
+        return f'<span class="drop-zone" data-answer="{A(ans.lower())}"></span>'
+    paras = []
+    for p in paragraphs(st['text']):
+        chunks = DND_RE.split(p)
+        html_p = ''.join(E(c) if i % 2 == 0 else zone(c) for i, c in enumerate(chunks))
+        paras.append(f'            <div class="story-text" style="margin-bottom:16px">\n              {html_p}\n            </div>')
+    check_coverage(used, verbs, f'grupo {n} h3')
+    bank = irregular_order(words, seed=n*7919)
+    tiles = '\n'.join(f'              <span class="tile" id="tile-h{n}-{i}" draggable="true" data-word="{A(w)}">{E(w.upper())}</span>'
+                      for i, w in enumerate(bank))
+    nl = '\n'
+    return f'''
+        <!-- ═════ HISTORIA 3 (ARRASTRAR) ═════ -->
+        <div id="ex-h3" class="ex-panel">
+          <div class="tip blue" style="margin-bottom:16px">
+            <span class="ti">💡</span>
+            <span>Los verbos ya están conjugados. Arrastra cada uno a su hueco según el <strong>significado</strong> y el <strong>contexto</strong> (o toca el verbo y después el hueco).
+              <span class="en">The verbs are already conjugated. Drag each one to its gap according to meaning and context (or tap the verb, then the gap).</span></span>
+          </div>
+          <div class="dnd-group">
+{story_header(st)}
+            <div class="dnd-bank">
+{tiles}
+            </div>
+{nl.join(paras)}
+{translation(st["en"])}
+{actions("dnd")}
+          </div>
+        </div><!-- /ex-h3 -->
+'''
+
 def group_page(g):
     n = g['n']
     verbs = V[(n-1)*20 : n*20]
@@ -149,6 +256,9 @@ def group_page(g):
 ''')
     for t in TENSES:
         out.append(f'          <button class="ex-tab" data-group="{t["key"]}">{t["tab"]}</button>\n')
+    out.append('          <button class="ex-tab" data-group="h1">📖 Historia 1</button>\n')
+    out.append('          <button class="ex-tab" data-group="h2">📜 Historia 2</button>\n')
+    out.append('          <button class="ex-tab" data-group="h3">🧲 Historia 3</button>\n')
     out.append('        </div>\n')
 
     # ── Vocabulary drag & drop ──
@@ -195,6 +305,11 @@ def group_page(g):
 ''')
         out.append('            </div>\n' + actions('fill') + f'\n          </div>\n        </div><!-- /ex-{t["key"]} -->\n')
 
+    # ── Stories ──
+    out.append(fill_story(n, 'h1', verbs))
+    out.append(fill_story(n, 'h2', verbs))
+    out.append(dnd_story(n, verbs))
+
     # ── Prev / next ──
     prev = f'<a href="verbos-100-{n-1}.html" class="vgroup-link">← Verbos {(n-2)*20+1}–{(n-1)*20}</a>' if n > 1 else '<a href="verbos-100.html" class="vgroup-link">← Todos los grupos</a>'
     nxt  = f'<a href="verbos-100-{n+1}.html" class="vgroup-link">Verbos {n*20+1}–{(n+1)*20} →</a>' if n < 5 else '<a href="verbos-100.html" class="vgroup-link">Todos los grupos →</a>'
@@ -215,7 +330,7 @@ def index_page():
     out.append('''
     <div class="hero">
       <h1>💯 Los 100 verbos más usados</h1>
-      <p>Los verbos más frecuentes del español, en 5 grupos de 20. Cada grupo tiene una infografía y ejercicios en presente, indefinido, imperfecto, futuro simple y futuro próximo.</p>
+      <p>Los verbos más frecuentes del español, en 5 grupos de 20. Cada grupo tiene una infografía, ejercicios en presente, indefinido, imperfecto, futuro simple y futuro próximo, y tres historias.</p>
     </div>
 
     <div class="content v100">
@@ -223,8 +338,8 @@ def index_page():
 
       <div class="tip yellow" style="margin-bottom:24px">
         <span class="ti">🗺️</span>
-        <span><strong>Cómo practicar:</strong> 1) mira la infografía y lee los ejemplos; 2) haz el ejercicio de vocabulario; 3) practica los 20 verbos en cada tiempo verbal.
-          <span class="en">How to practise: look at the infographic, do the vocabulary exercise, then practise the 20 verbs in each tense.</span></span>
+        <span><strong>Cómo practicar:</strong> 1) mira la infografía y lee los ejemplos; 2) haz el ejercicio de vocabulario; 3) practica los 20 verbos en cada tiempo verbal; 4) termina con las tres historias.
+          <span class="en">How to practise: look at the infographic, do the vocabulary exercise, practise the 20 verbs in each tense, then finish with the three stories.</span></span>
       </div>
 
       <div class="topic-grid">
@@ -239,7 +354,7 @@ def index_page():
           <div class="tc-title">{g["title"]}</div>
           <div class="tc-emos" aria-hidden="true">{emos}</div>
           <div class="tc-desc">{E(preview)}</div>
-          <div class="tc-footer"><span class="tc-level tc-level--grp">6 ejercicios</span><span class="tc-arrow">→</span></div>
+          <div class="tc-footer"><span class="tc-level tc-level--grp">9 ejercicios</span><span class="tc-arrow">→</span></div>
         </a>
 ''')
     out.append('''      </div>
