@@ -1003,6 +1003,7 @@ section[id] { scroll-margin-top: 120px; }
 .tc-level--blue   { background: var(--blue); }
 .tc-level--green  { background: var(--green); }
 .tc-level--orange { background: var(--orange); }
+.tc-level--purple { background: var(--purple); }
 .tc-pronto { font-size: 0.65rem; font-weight: 800; padding: 3px 8px; border-radius: 6px; background: #e5e7eb; color: #9ca3af; }
 .tc-arrow  { color: var(--red); font-weight: 900; }
 
@@ -1455,3 +1456,76 @@ section[id] { scroll-margin-top: 120px; }
 @media (max-width: 768px) {
   .story-toggle { margin-left: 0; width: 100%; }
 }
+
+/* ============================================================
+   100 VERBOS MÁS USADOS (verbos-100*.html)
+   --grp = group colour, set inline on .content / .topic-card
+   ============================================================ */
+.v100 { --grp: var(--red); }
+.v100 .en {
+  display: block; font-style: italic; font-weight: 600;
+  font-size: 0.78rem; color: #9ca3af; margin-top: 2px;
+}
+.v100 .en-inline { font-style: italic; font-weight: 600; font-size: 0.8em; color: #9ca3af; }
+.v100 .fi-sentence .en { line-height: 1.3; margin-top: -2px; }
+.v100 .tip a { color: inherit; font-weight: 800; }
+
+/* Infografía */
+.vgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+}
+.vcard {
+  position: relative;
+  background: white;
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+  border-top: 4px solid var(--grp);
+  padding: 18px 14px 14px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.vcard-num {
+  position: absolute; top: 8px; left: 10px;
+  font-size: 0.68rem; font-weight: 900;
+  color: white; background: var(--grp);
+  border-radius: 6px; padding: 1px 7px;
+}
+.vcard-emo { font-size: 2.6rem; line-height: 1.2; }
+.vcard-inf { font-size: 1.15rem; font-weight: 900; color: var(--grp); }
+.vcard-en  { font-size: 0.75rem; font-weight: 700; color: #6b7280; font-style: italic; line-height: 1.3; }
+.vcard-ej {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px dashed #e5e7eb;
+  font-size: 0.82rem; font-weight: 700; color: #374151;
+}
+.vcard-ej .en { font-size: 0.72rem; }
+
+/* Ejercicio de vocabulario */
+.vocab-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.vocab-list .di-sentence { font-style: normal; display: flex; align-items: center; gap: 6px; line-height: 1.4; min-height: 40px; }
+.vocab-list .drop-zone { margin-left: auto; flex-shrink: 0; }
+.vocab-emo { font-size: 1.3rem; vertical-align: middle; }
+.vocab-en  { font-weight: 700; }
+.vocab-list .drop-zone { min-width: 110px; }
+
+/* Futuro próximo: three-word answers */
+.fx-prox .fill-input { width: 190px; }
+
+/* Group navigation */
+.vgroup-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.vgroup-link {
+  background: white; border-radius: 12px; box-shadow: var(--card-shadow);
+  padding: 10px 18px; font-weight: 800; font-size: 0.88rem;
+  color: var(--grp); text-decoration: none; border: 2px solid transparent;
+}
+.vgroup-link:hover { border-color: var(--grp); }
+
+/* Index cards */
+.v100 .topic-card:hover { border-color: var(--grp); }
+.tc-emos { font-size: 1.2rem; letter-spacing: 2px; }
+.tc-level--grp { background: var(--grp); }

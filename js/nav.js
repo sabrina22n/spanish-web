@@ -24,6 +24,7 @@ const GRAMMAR_NAV = [
     section: 'Práctica',
     items: [
       { id: 'ejercicios',    label: 'Ejercicios',         href: 'ejercicios.html',    icon: '✏️', available: true  },
+      { id: 'verbos-100',    label: '100 verbos',         href: 'verbos-100.html',    icon: '💯', available: true  },
     ]
   }
 ];
