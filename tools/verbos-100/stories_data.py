@@ -22,7 +22,7 @@ Por la mañana {ir|voy} al mercado con mi hermano. En el mercado {haber|hay} fru
 
 A mediodía {quedar|quedo} con mis amigas en una terraza. Ellas siempre {llegar|llegan} tarde, ¡y yo nunca {saber|sé} por qué! Mientras espero, {ver|veo} pasar a la gente y {poner|pongo} música en el móvil.
 
-Por la tarde nosotras {hacer|hacemos} una tarta para el cumpleaños de Marta. Su novio le {dar|da} un regalo precioso, y todos la {querer|queremos} mucho. Marta {pasar|pasa} una tarde muy feliz.
+Por la tarde nosotras {hacer|hacemos} una tarta para el cumpleaños de Lucía. Su novio le {dar|da} un regalo precioso, y todos la {querer|queremos} mucho. Lucía {pasar|pasa} una tarde muy feliz.
 
 Por la noche estoy cansada, pero no {deber|debo} acostarme tarde, porque mañana tengo que estudiar.
 ''', en='''My name is Lucía, I'm from Seville and I'm twenty-five. I speak three languages: Spanish, English and a little French. Today is Saturday and I'm very happy, because on Saturdays I don't work and I can do whatever I want.
@@ -31,7 +31,7 @@ In the morning I go to the market with my brother. At the market there is fruit,
 
 At midday I meet my friends on a terrace. They always arrive late, and I never know why! While I wait, I watch people go by and I put some music on my phone.
 
-In the afternoon we make a cake for Marta's birthday. Her boyfriend gives her a beautiful present, and we all love her very much. Marta has a very happy afternoon.
+In the afternoon we make a cake for Lucía's birthday. Her boyfriend gives her a beautiful present, and we all love her very much. Lucía has a very happy afternoon.
 
 At night I'm tired, but I shouldn't go to bed late, because tomorrow I have to study.'''),
 h2=dict(icon='🚋', title='Un viaje a Lisboa', tense='pasado', text='''

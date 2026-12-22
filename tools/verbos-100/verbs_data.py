@@ -29,7 +29,7 @@ v('estar','📍','to be (location, state)','Estoy en casa.',"I'm at home.",
   ('Tranquilo, la comida ___ lista en cinco minutos.','va a estar',"Relax, the food is going to be ready in five minutes."))
 v('tener','🤲','to have','Tengo dos hermanos.','I have two brothers.',
   ('Nosotros ___ un perro y dos gatos.','tenemos','We have a dog and two cats.'),
-  ('Ayer Marta ___ un examen muy difícil.','tuvo','Yesterday Marta had a very difficult exam.'),
+  ('Ayer Lucía ___ un examen muy difícil.','tuvo','Yesterday Lucía had a very difficult exam.'),
   ('De pequeño, yo ___ el pelo rubio.','tenía','When I was little, I had blond hair.'),
   ('El año que viene, mi hermana ___ treinta años.','tendrá','Next year my sister will be thirty.'),
   ('Si no estudias, tú ___ problemas en el examen.','vas a tener',"If you don't study, you're going to have problems in the exam."))
@@ -235,7 +235,7 @@ v('empezar','🚦','to start / to begin','Empiezo a trabajar a las nueve.','I st
   ('Nosotros ___ a estudiar japonés.','vamos a empezar',"We're going to start studying Japanese."))
 v('esperar','⏰','to wait (for) / to hope','Espero el autobús.','I wait for the bus.',
   ('Ellos ___ el tren en el andén.','esperan','They are waiting for the train on the platform.'),
-  ('Ayer yo ___ a Marta una hora.','esperé','Yesterday I waited for Marta for an hour.'),
+  ('Ayer yo ___ a Lucía una hora.','esperé','Yesterday I waited for Lucía for an hour.'),
   ('Los niños ___ los regalos con mucha ilusión.','esperaban','The children were waiting for the presents with great excitement.'),
   ('Nosotros te ___ en la puerta del cine.','esperaremos',"We'll wait for you at the cinema entrance."),
   ('¿Tú ___ aquí todo el día?','vas a esperar','Are you going to wait here all day?'))
