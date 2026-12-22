@@ -16,6 +16,11 @@
     else                   el.classList.add('zero');
   }
 
+  // Optional explanations (.ex-why): shown on check, hidden on reset
+  function toggleWhy(group, show) {
+    group.querySelectorAll('.ex-why').forEach(w => w.classList.toggle('show', show));
+  }
+
   // Tab switching
   document.querySelectorAll('.ex-tab').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -45,6 +50,7 @@
         total++;
       });
       updateScore(group.querySelector('.fill-score'), correct, total);
+      toggleWhy(group, true);
     });
 
     group.querySelector('.fill-reset').addEventListener('click', () => {
@@ -53,6 +59,7 @@
       const sc = group.querySelector('.fill-score');
       sc.textContent = '';
       sc.className = 'fill-score';
+      toggleWhy(group, false);
     });
   });
 
@@ -80,6 +87,7 @@
         total++;
       });
       updateScore(group.querySelector('.mc-score'), correct, total);
+      toggleWhy(group, true);
     });
 
     group.querySelector('.mc-reset').addEventListener('click', () => {
@@ -87,6 +95,7 @@
       const sc = group.querySelector('.mc-score');
       sc.textContent = '';
       sc.className = 'mc-score';
+      toggleWhy(group, false);
     });
   });
 
