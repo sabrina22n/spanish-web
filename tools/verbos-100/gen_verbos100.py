@@ -233,16 +233,31 @@ def group_page(g):
       <!-- INFOGRAFÍA -->
       <section id="infografia" class="section">
         <h2 class="section-title"><span class="ico">🖼️</span> Infografía <span class="en-inline">(the 20 verbs)</span></h2>
+        <div class="tip blue" style="margin-bottom:16px">
+          <span class="ti">💡</span>
+          <span>Toca una carta para girarla y ver la traducción.
+            <span class="en">Tap a card to flip it and see the translation.</span></span>
+        </div>
         <div class="vgrid">
 ''')
     for i, x in enumerate(verbs):
-        out.append(f'''          <div class="vcard">
-            <span class="vcard-num">{first+i}</span>
-            <div class="vcard-emo" aria-hidden="true">{x["emo"]}</div>
-            <div class="vcard-inf">{E(x["inf"])}</div>
-            <div class="vcard-en">{E(x["en"])}</div>
-            <div class="vcard-ej">{E(x["ej"])}<span class="en">{E(x["ej_en"])}</span></div>
-          </div>
+        out.append(f'''          <button type="button" class="vcard" aria-pressed="false">
+            <span class="vcard-inner">
+              <span class="vcard-face vcard-front">
+                <span class="vcard-num">{first+i}</span>
+                <span class="vcard-emo" aria-hidden="true">{x["emo"]}</span>
+                <span class="vcard-inf">{E(x["inf"])}</span>
+                <span class="vcard-ej">{E(x["ej"])}</span>
+                <span class="vcard-flip" aria-hidden="true">↻</span>
+              </span>
+              <span class="vcard-face vcard-back" lang="en" aria-hidden="true">
+                <span class="vcard-num">{first+i}</span>
+                <span class="vcard-en">{E(x["en"])}</span>
+                <span class="vcard-ej">{E(x["ej_en"])}</span>
+                <span class="vcard-flip" aria-hidden="true">↻</span>
+              </span>
+            </span>
+          </button>
 ''')
     out.append('''        </div>
       </section>

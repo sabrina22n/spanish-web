@@ -195,6 +195,16 @@
   });
 })();
 
+// Flip cards (100 verbos): Spanish on the front, translation on the back
+document.querySelectorAll('.vcard').forEach(card => {
+  card.addEventListener('click', () => {
+    const flipped = card.classList.toggle('flipped');
+    card.setAttribute('aria-pressed', flipped);
+    card.querySelector('.vcard-front').setAttribute('aria-hidden', flipped);
+    card.querySelector('.vcard-back').setAttribute('aria-hidden', !flipped);
+  });
+});
+
 function setupSectionNav() {
   const sections = document.querySelectorAll('section[id]');
   const navLinks = document.querySelectorAll('.sticky-nav a');
