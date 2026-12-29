@@ -297,9 +297,9 @@ def group_page(g):
             <div class="fill-list">
 ''')
         for i, x in enumerate(order, 1):
-            s, ans, en = x[t['key']]
+            s, ans, _en = x[t['key']]  # la traducción no se muestra en los ejercicios
             out.append(f'''              <div class="fill-item" data-answer="{A(ans)}">
-                <div class="fi-sentence"><span class="fi-num">{i}.</span> {blank(s)} <span class="fi-options">({E(x["inf"])})</span><span class="en">{E(en)}</span></div>
+                <div class="fi-sentence"><span class="fi-num">{i}.</span> {blank(s)} <span class="fi-options">({E(x["inf"])})</span></div>
                 <span class="fill-hint"></span>
               </div>
 ''')

@@ -50,7 +50,7 @@ v('decir','💬','to say / to tell','Digo la verdad.','I tell the truth.',
   ('¿Qué te ___ Pablo ayer?','dijo','What did Pablo tell you yesterday?'),
   ('Mi abuelo siempre ___ que la familia es lo más importante.','decía','My grandfather always used to say that family is the most important thing.'),
   ('Te prometo que yo no ___ nada a nadie.','diré',"I promise I won't tell anyone anything."),
-  ('Esta noche les ___ la verdad a mis padres.','voy a decir',"Tonight I'm going to tell my parents the truth."))
+  ('Esta noche yo les ___ la verdad a mis padres.','voy a decir',"Tonight I'm going to tell my parents the truth."))
 v('ir','🚶','to go','Voy al trabajo en bus.','I go to work by bus.',
   ('Ellos ___ al gimnasio tres veces por semana.','van','They go to the gym three times a week.'),
   ('El sábado pasado nosotros ___ al cine.','fuimos','Last Saturday we went to the cinema.'),
@@ -516,7 +516,7 @@ v('tocar','🎸','to touch / to play (an instrument)','Toco la guitarra.','I pla
   ('Esta noche la orquesta ___ música de Mozart.','tocará','Tonight the orchestra will play Mozart.'),
   ('¿Ustedes ___ una canción en la boda?','van a tocar','Are you going to play a song at the wedding?'))
 v('reconocer','🕵️','to recognise / to admit','Te reconozco.','I recognise you.',
-  ('¿Me ___? Soy Laura, de la escuela.','reconoces',"Do you recognise me? I'm Laura, from school."),
+  ('¿Me ___, Carlos? Soy Laura, de la escuela.','reconoces',"Do you recognise me? I'm Laura, from school."),
   ('Con las gafas de sol, yo no te ___.','reconocí',"With your sunglasses on, I didn't recognise you."),
   ('Al final, mi abuela ya no ___ a nadie.','reconocía','In the end, my grandmother no longer recognised anyone.'),
   ('Con ese pelo, nadie te ___.','reconocerá',"With that hair nobody will recognise you."),
