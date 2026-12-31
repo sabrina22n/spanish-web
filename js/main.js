@@ -21,6 +21,19 @@
     group.querySelectorAll('.ex-why').forEach(w => w.classList.toggle('show', show));
   }
 
+  // Comparison cards: repeat the column header inside each cell (shown only when stacked)
+  document.querySelectorAll('.vs-card:not(.compact)').forEach(card => {
+    const heads = card.querySelectorAll('.vs-header .vs-col-head');
+    card.querySelectorAll('.vs-row').forEach(row => {
+      row.querySelectorAll('.vs-cell').forEach((cell, i) => {
+        if (!heads[i]) return;
+        const label = heads[i].cloneNode(true);
+        label.classList.add('vs-label');
+        cell.prepend(label);
+      });
+    });
+  });
+
   // Tab switching
   document.querySelectorAll('.ex-tab').forEach(btn => {
     btn.addEventListener('click', () => {

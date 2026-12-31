@@ -1165,7 +1165,7 @@ section[id] { scroll-margin-top: 120px; }
 }
 .vs-row:last-child { border-bottom: none; }
 .vs-cell { padding: 12px 20px; font-size: 0.85rem; line-height: 1.4; }
-.vs-cell:first-child { border-right: 2px solid #f3f4f6; }
+.vs-cell:not(:last-child) { border-right: 2px solid #f3f4f6; }
 .vs-cell em { color: #374151; display: block; margin-top: 4px; }
 .vs-cell strong { color: var(--dark); }
 
@@ -1173,7 +1173,6 @@ section[id] { scroll-margin-top: 120px; }
 .vs-col-head.blue { background: var(--blue); }
 .vs-card.three .vs-header,
 .vs-card.three .vs-row { grid-template-columns: 1fr 1fr 1fr; }
-.vs-card.three .vs-cell:nth-child(2) { border-right: 2px solid #f3f4f6; }
 
 /* Four-column variant (adds Pluscuamperfecto) */
 .vs-col-head.purple { background: var(--purple); }
@@ -1181,8 +1180,25 @@ section[id] { scroll-margin-top: 120px; }
 .vs-card.four .vs-row { grid-template-columns: repeat(4, 1fr); }
 .vs-card.four .vs-col-head,
 .vs-card.four .vs-cell { padding-left: 14px; padding-right: 14px; }
-.vs-card.four .vs-cell:nth-child(2),
-.vs-card.four .vs-cell:nth-child(3) { border-right: 2px solid #f3f4f6; }
+
+/* Stacked layout: the header is hidden and each cell shows its own column
+   label (added by main.js). Mobile only.
+   .compact (short cells) always stays side by side. */
+.vs-col-head.vs-label { display: none; }
+@media (max-width: 600px) {
+  .vs-card:not(.compact) .vs-header { display: none; }
+  .vs-card:not(.compact) .vs-row { grid-template-columns: 1fr; padding: 8px 0; border-bottom-width: 8px; }
+  .vs-card:not(.compact) .vs-row:last-child { border-bottom: none; }
+  .vs-card:not(.compact) .vs-cell { border-right: none; padding: 10px 20px; }
+  .vs-card:not(.compact) .vs-label { display: table; padding: 3px 12px; margin-bottom: 8px; border-radius: 99px; font-size: 0.75rem; }
+}
+/* Tablet: keep the columns, just tighter */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .vs-card:is(.three, .four) .vs-col-head { padding: 12px 6px; font-size: 0.8rem; }
+  .vs-card:is(.three, .four) .vs-cell { padding: 10px 12px; font-size: 0.8rem; }
+  .vs-card.four .vs-col-head { padding: 12px 4px; font-size: 0.7rem; }
+  .vs-card.four .vs-cell { padding: 10px 8px; }
+}
 
 /* ============================================================
    MOOD BANNER (Indicativo / Subjuntivo / Imperativo intros)
@@ -1296,18 +1312,6 @@ section[id] { scroll-margin-top: 120px; }
   .home-content { padding: 24px 20px; }
   .conj-grid { grid-template-columns: 1fr; }
   .topic-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
-  .vs-header, .vs-row { grid-template-columns: 1fr; }
-  .vs-cell:first-child { border-right: none; border-bottom: 2px solid #f3f4f6; }
-  .vs-card.three .vs-header, .vs-card.three .vs-row,
-  .vs-card.four .vs-header, .vs-card.four .vs-row { grid-template-columns: 1fr; }
-  .vs-card.three .vs-cell,
-  .vs-card.four .vs-cell { border-right: none; border-bottom: 2px solid #f3f4f6; border-left: 5px solid transparent; }
-  .vs-card.three .vs-cell:nth-child(1), .vs-card.four .vs-cell:nth-child(1) { border-left-color: var(--red); }
-  .vs-card.three .vs-cell:nth-child(2), .vs-card.four .vs-cell:nth-child(2) { border-left-color: var(--orange); }
-  .vs-card.three .vs-cell:nth-child(3), .vs-card.four .vs-cell:nth-child(3) { border-left-color: var(--blue); }
-  .vs-card.four .vs-cell:nth-child(4) { border-left-color: var(--purple); }
-  .vs-card.three .vs-cell:nth-child(3),
-  .vs-card.four .vs-cell:nth-child(4) { border-bottom: none; }
   .mood-banner { flex-direction: column; text-align: center; }
   .tense-nav { flex-direction: column; }
   .tense-nav .tn-next { text-align: left; }
