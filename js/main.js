@@ -34,6 +34,19 @@
     });
   });
 
+  // View tabs: each button shows the element whose id is in data-view
+  document.querySelectorAll('.view-tabs').forEach(bar => {
+    const tabs = bar.querySelectorAll('.view-tab');
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      tabs.forEach(t => {
+        const on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-pressed', on);
+        document.getElementById(t.dataset.view).hidden = !on;
+      });
+    }));
+  });
+
   // Tab switching
   document.querySelectorAll('.ex-tab').forEach(btn => {
     btn.addEventListener('click', () => {

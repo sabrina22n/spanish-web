@@ -1201,6 +1201,75 @@ section[id] { scroll-margin-top: 120px; }
 }
 
 /* ============================================================
+   VIEW TABS + COMPARED CONJUGATION TABLE
+   ============================================================ */
+.view-tabs {
+  display: flex;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px;
+  margin-bottom: 24px;
+  background: #e5e7eb;
+  border-radius: 14px;
+}
+.view-tab {
+  border: none;
+  border-radius: 10px;
+  padding: 9px 18px;
+  background: transparent;
+  color: #4b5563;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+.view-tab:hover { color: var(--dark); }
+.view-tab.active { background: white; color: var(--red); box-shadow: 0 1px 4px rgba(0,0,0,0.12); }
+/* One card per tense: persons in rows, hablar / comer / vivir in columns */
+.conj-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.conj-compare {
+  --tense: var(--red);
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+}
+.conj-compare.orange { --tense: var(--orange); }
+.conj-compare.blue   { --tense: var(--blue); }
+.conj-compare.purple { --tense: var(--purple); }
+.conj-compare.compound:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.conj-compare h3 { padding: 11px 16px; background: var(--tense); color: white; font-size: 0.95rem; font-weight: 900; }
+.conj-compare h3 span { display: inline-block; margin-left: 6px; font-size: 0.78rem; font-weight: 600; }
+.conj-compare table { width: 100%; border-collapse: collapse; }
+.conj-compare th, .conj-compare td { padding: 8px; font-size: 0.86rem; line-height: 1.3; text-align: left; }
+.conj-compare tr > :first-child { padding-left: 16px; }
+.conj-compare tbody tr { border-top: 1px solid #f3f4f6; }
+.conj-compare thead { background: #f9fafb; }
+.conj-compare thead th { color: var(--dark); font-weight: 800; }
+.conj-compare tbody th { color: #6b7280; font-weight: 600; font-size: 0.78rem; }
+.conj-compare tbody td { color: var(--dark); font-weight: 700; }
+.conj-compare b { color: var(--tense); font-weight: 900; }
+/* narrow compound cards: auxiliary above the participle in every row */
+.conj-compare.compound:not(:last-child:nth-child(odd)) td b:first-child { display: block; }
+@media (max-width: 1024px) {
+  .conj-cards { grid-template-columns: 1fr; }
+  .conj-compare.compound:not(:last-child:nth-child(odd)) td b:first-child { display: inline; }
+}
+@media (max-width: 600px) {
+  .view-tab { padding: 9px 12px; font-size: 0.82rem; }
+  .conj-compare tr > :first-child { padding-left: 12px; }
+  .conj-compare.compound td b:first-child,
+  .conj-compare.compound:not(:last-child:nth-child(odd)) td b:first-child { display: block; }
+}
+
+/* ============================================================
    MOOD BANNER (Indicativo / Subjuntivo / Imperativo intros)
    ============================================================ */
 .mood-banner {

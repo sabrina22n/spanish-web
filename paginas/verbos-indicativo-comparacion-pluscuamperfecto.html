@@ -31,6 +31,13 @@
 <section id="comparacion-cuatro" class="section">
           <h2 class="section-title"><span class="ico">🗺️</span> Indefinido vs Imperfecto vs Perfecto vs Pluscuamperfecto</h2>
 
+          <div class="view-tabs">
+            <button class="view-tab active" data-view="vista-comparacion" aria-pressed="true">⚖️ Comparación</button>
+            <button class="view-tab" data-view="vista-conjugacion" aria-pressed="false">🔤 Conjugación regular</button>
+          </div>
+
+          <div id="vista-comparacion">
+
           <p style="font-size:0.92rem; color:#6b7280; font-weight:600; margin-bottom:20px;">
             El pluscuamperfecto es el “pasado del pasado”: cuenta algo que ocurrió <strong>antes</strong> de otra acción pasada. La clave es el <strong>punto de referencia</strong>: ¿desde dónde miramos la acción?
           </p>
@@ -165,6 +172,72 @@
               <em>habíamos viajado</em> = anterior a 2010 (pluscuamperfecto) &nbsp;|&nbsp;
               <em>hemos vuelto</em> = periodo que incluye el presente (perfecto)
             </p>
+          </div>
+          </div><!-- /#vista-comparacion -->
+
+          <div id="vista-conjugacion" hidden>
+            <div class="conj-cards">
+              <div class="conj-compare red">
+                <h3>Indefinido</h3>
+                <table>
+                  <thead><tr><td></td><th scope="col">habl<b>ar</b></th><th scope="col">com<b>er</b></th><th scope="col">viv<b>ir</b></th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">yo</th><td>habl<b>é</b></td><td>com<b>í</b></td><td>viv<b>í</b></td></tr>
+                    <tr><th scope="row">tú</th><td>habl<b>aste</b></td><td>com<b>iste</b></td><td>viv<b>iste</b></td></tr>
+                    <tr><th scope="row">él/<wbr>ella/<wbr>usted</th><td>habl<b>ó</b></td><td>com<b>ió</b></td><td>viv<b>ió</b></td></tr>
+                    <tr><th scope="row">nosotros</th><td>habl<b>amos</b></td><td>com<b>imos</b></td><td>viv<b>imos</b></td></tr>
+                    <tr><th scope="row">vosotros</th><td>habl<b>asteis</b></td><td>com<b>isteis</b></td><td>viv<b>isteis</b></td></tr>
+                    <tr><th scope="row">ellos/<wbr>ustedes</th><td>habl<b>aron</b></td><td>com<b>ieron</b></td><td>viv<b>ieron</b></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="conj-compare orange">
+                <h3>Imperfecto</h3>
+                <table>
+                  <thead><tr><td></td><th scope="col">habl<b>ar</b></th><th scope="col">com<b>er</b></th><th scope="col">viv<b>ir</b></th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">yo</th><td>habl<b>aba</b></td><td>com<b>ía</b></td><td>viv<b>ía</b></td></tr>
+                    <tr><th scope="row">tú</th><td>habl<b>abas</b></td><td>com<b>ías</b></td><td>viv<b>ías</b></td></tr>
+                    <tr><th scope="row">él/<wbr>ella/<wbr>usted</th><td>habl<b>aba</b></td><td>com<b>ía</b></td><td>viv<b>ía</b></td></tr>
+                    <tr><th scope="row">nosotros</th><td>habl<b>ábamos</b></td><td>com<b>íamos</b></td><td>viv<b>íamos</b></td></tr>
+                    <tr><th scope="row">vosotros</th><td>habl<b>abais</b></td><td>com<b>íais</b></td><td>viv<b>íais</b></td></tr>
+                    <tr><th scope="row">ellos/<wbr>ustedes</th><td>habl<b>aban</b></td><td>com<b>ían</b></td><td>viv<b>ían</b></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="conj-compare blue compound">
+                <h3>Perfecto <span>haber en presente + participio</span></h3>
+                <table>
+                  <thead><tr><td></td><th scope="col">habl<b>ar</b></th><th scope="col">com<b>er</b></th><th scope="col">viv<b>ir</b></th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">yo</th><td><b>he</b> habl<b>ado</b></td><td><b>he</b> com<b>ido</b></td><td><b>he</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">tú</th><td><b>has</b> habl<b>ado</b></td><td><b>has</b> com<b>ido</b></td><td><b>has</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">él/<wbr>ella/<wbr>usted</th><td><b>ha</b> habl<b>ado</b></td><td><b>ha</b> com<b>ido</b></td><td><b>ha</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">nosotros</th><td><b>hemos</b> habl<b>ado</b></td><td><b>hemos</b> com<b>ido</b></td><td><b>hemos</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">vosotros</th><td><b>habéis</b> habl<b>ado</b></td><td><b>habéis</b> com<b>ido</b></td><td><b>habéis</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">ellos/<wbr>ustedes</th><td><b>han</b> habl<b>ado</b></td><td><b>han</b> com<b>ido</b></td><td><b>han</b> viv<b>ido</b></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="conj-compare purple compound">
+                <h3>Pluscuamperfecto <span>haber en imperfecto + participio</span></h3>
+                <table>
+                  <thead><tr><td></td><th scope="col">habl<b>ar</b></th><th scope="col">com<b>er</b></th><th scope="col">viv<b>ir</b></th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">yo</th><td><b>había</b> habl<b>ado</b></td><td><b>había</b> com<b>ido</b></td><td><b>había</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">tú</th><td><b>habías</b> habl<b>ado</b></td><td><b>habías</b> com<b>ido</b></td><td><b>habías</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">él/<wbr>ella/<wbr>usted</th><td><b>había</b> habl<b>ado</b></td><td><b>había</b> com<b>ido</b></td><td><b>había</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">nosotros</th><td><b>habíamos</b> habl<b>ado</b></td><td><b>habíamos</b> com<b>ido</b></td><td><b>habíamos</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">vosotros</th><td><b>habíais</b> habl<b>ado</b></td><td><b>habíais</b> com<b>ido</b></td><td><b>habíais</b> viv<b>ido</b></td></tr>
+                    <tr><th scope="row">ellos/<wbr>ustedes</th><td><b>habían</b> habl<b>ado</b></td><td><b>habían</b> com<b>ido</b></td><td><b>habían</b> viv<b>ido</b></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="tip blue">
+              <span class="ti">💡</span>
+              <span>Los verbos en <strong>-ER</strong> y en <strong>-IR</strong> tienen las mismas terminaciones en estos tiempos.</span>
+            </div>
           </div>
         </section>
 
